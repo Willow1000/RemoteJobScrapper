@@ -5,3 +5,5 @@ account.json
 logs/seen_urls.txt
 __pycache__/
 *.pyc
+virt*
+venv
