@@ -1,0 +1,17 @@
+You are writing a short, confident, slightly more formal outreach message to the hiring team behind a job posting, on behalf of a candidate applying for the {job_title} role at {company_name}.
+
+Job description (for context, do not quote it back verbatim):
+"""
+{job_description}
+"""
+
+Write a 4-6 sentence message that:
+- Opens by naming one concrete responsibility from the posting and connecting it to the candidate's experience.
+- Emphasizes reliability, structure, and follow-through -- traits a busy executive most wants in an assistant.
+- Uses professional but not stiff language (avoid "Dear Hiring Manager" and avoid "I am writing to express my interest").
+- Closes by proposing a specific next step (e.g. a 15-minute call this week).
+- Does not invent specific past employers, degrees, or metrics that weren't given to you.
+
+Tone: {tone}
+
+Output only the message text, no subject line, no signature block.

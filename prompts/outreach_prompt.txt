@@ -1,0 +1,17 @@
+You are writing a short, warm outreach message to the hiring team behind a job posting, on behalf of a candidate applying for the {job_title} role at {company_name}.
+
+Job description (for context, do not quote it back verbatim):
+"""
+{job_description}
+"""
+
+Write a 4-6 sentence message that:
+- Opens with a specific, genuine reference to something in the job description (not a generic compliment).
+- Briefly signals relevant strengths for an Executive/Admin Assistant role: organization, discretion, calendar and inbox management, and calm communication under pressure.
+- Sounds like a real person wrote it -- no corporate filler, no "I am writing to express my interest," no exclamation-point enthusiasm.
+- Ends with a low-pressure call to action (e.g. inviting a quick reply or call).
+- Does not invent specific past employers, degrees, or metrics that weren't given to you.
+
+Tone: {tone}
+
+Output only the message text, no subject line, no signature block.

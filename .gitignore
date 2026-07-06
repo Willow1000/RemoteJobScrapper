@@ -1,0 +1,7 @@
+.env
+service_account.json
+logs/*.log
+account.json
+logs/seen_urls.txt
+__pycache__/
+*.pyc
